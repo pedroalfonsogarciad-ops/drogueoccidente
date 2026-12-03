@@ -1,0 +1,1190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Droguería Veterinaria Occidente | Abastecimiento Mayorista B2B Certificado</title>
+    
+    <!-- Google Fonts: Plus Jakarta Sans (Títulos modernos y autoritarios) & Inter (Lectura técnica limpia) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+    
+    <!-- Bootstrap 5.3 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+
+    <style>
+        :root {
+            /* Paleta de Colores Estratégica: Confianza Clínica, Cadena de Frío y Rentabilidad Agropecuaria */
+            --vet-navy: #0B2545;        /* Autoridad médica y solidez corporativa */
+            --vet-teal: #0077B6;        /* Cadena de frío certificada 2°C - 8°C */
+            --vet-cyan: #00B4D8;        /* Tecnología, portal B2B en tiempo real */
+            --vet-emerald: #10B981;     /* Rentabilidad, márgenes del 35% y salud */
+            --vet-amber: #F59E0B;       /* Llamados a la acción de alta conversión y urgencia */
+            --vet-amber-hover: #D97706;
+            --vet-slate: #F8FAFC;       /* Fondo limpio y clínico */
+            --vet-text: #1E293B;
+            --vet-muted: #64748B;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--vet-text);
+            background-color: #FFFFFF;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, .font-heading {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            letter-spacing: -0.02em;
+        }
+
+        /* Sticky Header Minimalista (Regla de Oro: Sin menú de fugas) */
+        .navbar-b2b {
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(10px);
+            border-bottom: 1px solid #E2E8F0;
+            padding: 0.75rem 0;
+            z-index: 1030;
+        }
+
+        .brand-logo {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-weight: 800;
+            color: var(--vet-navy);
+            font-size: 1.25rem;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.6rem;
+        }
+
+        .brand-icon {
+            width: 38px;
+            height: 38px;
+            background: linear-gradient(135deg, var(--vet-navy), var(--vet-teal));
+            color: white;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.2rem;
+        }
+
+        /* Botones Ergonómicos (Mínimo 48px alto para uso móvil con pulgar) */
+        .btn-cta-primary {
+            background-color: var(--vet-amber);
+            color: #0F172A;
+            font-weight: 700;
+            border: none;
+            border-radius: 10px;
+            min-height: 52px;
+            padding: 0.75rem 1.75rem;
+            box-shadow: 0 10px 20px -5px rgba(245, 158, 11, 0.45);
+            transition: all 0.25s ease;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .btn-cta-primary:hover {
+            background-color: var(--vet-amber-hover);
+            color: #0F172A;
+            transform: translateY(-2px);
+            box-shadow: 0 14px 24px -5px rgba(245, 158, 11, 0.55);
+        }
+
+        .btn-b2b-outline {
+            border: 1.5px solid var(--vet-navy);
+            color: var(--vet-navy);
+            font-weight: 600;
+            border-radius: 8px;
+            min-height: 44px;
+            padding: 0.45rem 1rem;
+            font-size: 0.875rem;
+            transition: all 0.2s ease;
+        }
+
+        .btn-b2b-outline:hover {
+            background-color: var(--vet-navy);
+            color: #FFFFFF;
+        }
+
+        .btn-b2b-solid {
+            background-color: var(--vet-navy);
+            color: #FFFFFF;
+            font-weight: 600;
+            border-radius: 8px;
+            min-height: 44px;
+            padding: 0.45rem 1.1rem;
+            font-size: 0.875rem;
+            border: none;
+            transition: all 0.2s ease;
+        }
+
+        .btn-b2b-solid:hover {
+            background-color: var(--vet-teal);
+            color: #FFFFFF;
+        }
+
+        /* Hero Section */
+        .hero-section {
+            background: linear-gradient(180deg, #F0F7FF 0%, #FFFFFF 100%);
+            padding-top: 2.5rem;
+            padding-bottom: 4rem;
+            position: relative;
+        }
+
+        .authority-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            background-color: #E0F2FE;
+            color: var(--vet-navy);
+            border: 1px solid #BAE6FD;
+            font-weight: 700;
+            font-size: 0.75rem;
+            padding: 0.45rem 0.9rem;
+            border-radius: 50px;
+            letter-spacing: 0.03em;
+        }
+
+        .cold-chain-badge {
+            background: rgba(11, 37, 69, 0.92);
+            backdrop-filter: blur(8px);
+            color: #FFFFFF;
+            border-radius: 12px;
+            padding: 0.85rem 1.15rem;
+            border-left: 4px solid var(--vet-cyan);
+            box-shadow: 0 12px 25px rgba(11, 37, 69, 0.25);
+        }
+
+        .hero-visual-wrapper {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 25px 50px -12px rgba(11, 37, 69, 0.22);
+            border: 4px solid #FFFFFF;
+        }
+
+        .hero-visual-wrapper img {
+            width: 100%;
+            height: 460px;
+            object-fit: cover;
+            display: block;
+        }
+
+        /* Sección 2: Barra de Autoridad y Marcas */
+        .brands-strip {
+            background-color: var(--vet-slate);
+            border-top: 1px solid #E2E8F0;
+            border-bottom: 1px solid #E2E8F0;
+        }
+
+        .lab-badge {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 10px;
+            padding: 0.75rem 1.25rem;
+            font-weight: 800;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #64748B;
+            filter: grayscale(100%);
+            opacity: 0.78;
+            transition: all 0.25s ease;
+            text-align: center;
+            font-size: 0.95rem;
+        }
+
+        .lab-badge:hover {
+            filter: grayscale(0%);
+            opacity: 1;
+            color: var(--vet-navy);
+            border-color: var(--vet-teal);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 15px rgba(0, 119, 182, 0.08);
+        }
+
+        .metric-card {
+            background: #FFFFFF;
+            border-radius: 14px;
+            padding: 1.5rem;
+            border: 1px solid #E2E8F0;
+            height: 100%;
+        }
+
+        /* Sección 3: Diferenciadores 2x2 */
+        .feature-card {
+            background: #FFFFFF;
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 2rem;
+            height: 100%;
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--vet-teal);
+            box-shadow: 0 20px 35px -10px rgba(11, 37, 69, 0.08);
+            transform: translateY(-3px);
+        }
+
+        .feature-icon-box {
+            width: 54px;
+            height: 54px;
+            border-radius: 14px;
+            background: #EFF6FF;
+            color: var(--vet-teal);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.6rem;
+            margin-bottom: 1.25rem;
+        }
+
+        /* Sección 4: Oferta Gancho */
+        .promo-banner {
+            background: linear-gradient(135deg, var(--vet-navy) 0%, #103A6B 100%);
+            border: 2px solid var(--vet-amber);
+            border-radius: 20px;
+            color: #FFFFFF;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* Sección 5: Rutas Logísticas */
+        .route-row {
+            border-radius: 12px;
+            border: 1px solid #E2E8F0;
+            padding: 1.15rem;
+            margin-bottom: 0.85rem;
+            background: #FFFFFF;
+            transition: border-color 0.2s;
+        }
+
+        .route-row:hover {
+            border-color: var(--vet-teal);
+        }
+
+        .badge-time {
+            background-color: #DCFCE7;
+            color: #166534;
+            font-weight: 700;
+            padding: 0.35rem 0.75rem;
+            border-radius: 6px;
+            font-size: 0.8rem;
+        }
+
+        /* Sección 6: Testimonios */
+        .testimonial-card {
+            background: var(--vet-slate);
+            border: 1px solid #E2E8F0;
+            border-radius: 16px;
+            padding: 2rem;
+            height: 100%;
+        }
+
+        .doctor-avatar {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid var(--vet-teal);
+        }
+
+        /* Sección 7: Formulario B2B */
+        .form-card {
+            background: #FFFFFF;
+            border-radius: 20px;
+            box-shadow: 0 25px 50px -12px rgba(11, 37, 69, 0.14);
+            border: 1px solid #CBD5E1;
+            padding: 2.25rem;
+        }
+
+        .form-control, .form-select {
+            min-height: 50px;
+            border-radius: 10px;
+            border: 1.5px solid #CBD5E1;
+            font-size: 1rem;
+        }
+
+        .form-control:focus, .form-select:focus {
+            border-color: var(--vet-teal);
+            box-shadow: 0 0 0 4px rgba(0, 119, 182, 0.12);
+        }
+
+        .focus-option-card {
+            border: 1.5px solid #CBD5E1;
+            border-radius: 10px;
+            padding: 0.85rem 1rem;
+            cursor: pointer;
+            transition: all 0.2s;
+            display: flex;
+            align-items: center;
+            gap: 0.65rem;
+            font-weight: 600;
+        }
+
+        .focus-option-card:has(input:checked) {
+            border-color: var(--vet-teal);
+            background-color: #F0F9FF;
+            color: var(--vet-navy);
+        }
+
+        /* Acordeón FAQ */
+        .accordion-item {
+            border: 1px solid #E2E8F0 !important;
+            border-radius: 12px !important;
+            margin-bottom: 0.85rem;
+            overflow: hidden;
+        }
+
+        .accordion-button {
+            font-weight: 700;
+            color: var(--vet-navy);
+            background-color: #FFFFFF;
+            padding: 1.15rem 1.25rem;
+        }
+
+        .accordion-button:not(.collapsed) {
+            background-color: #F0F9FF;
+            color: var(--vet-teal);
+            box-shadow: none;
+        }
+
+        /* Globos Flotantes de WhatsApp e Instagram */
+        .floating-socials {
+            position: fixed;
+            bottom: 22px;
+            right: 20px;
+            z-index: 1050;
+            display: flex;
+            flex-direction: column;
+            align-items: flex-end;
+            gap: 12px;
+        }
+
+        .whatsapp-wrapper {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .whatsapp-tooltip {
+            background: #FFFFFF;
+            color: var(--vet-navy);
+            font-size: 0.82rem;
+            font-weight: 600;
+            padding: 0.55rem 0.9rem;
+            border-radius: 12px;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.14);
+            border: 1px solid #E2E8F0;
+            max-width: 220px;
+            line-height: 1.25;
+            position: relative;
+        }
+
+        .btn-float-wa {
+            width: 58px;
+            height: 58px;
+            border-radius: 50%;
+            background-color: #25D366;
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.85rem;
+            box-shadow: 0 10px 25px rgba(37, 211, 102, 0.45);
+            text-decoration: none;
+            transition: transform 0.25s ease;
+        }
+
+        .btn-float-wa:hover {
+            transform: scale(1.08);
+            color: #FFFFFF;
+        }
+
+        .btn-float-ig {
+            width: 50px;
+            height: 50px;
+            border-radius: 50%;
+            background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fdf497 5%, #fd5949 45%, #d6249f 60%, #285AEB 90%);
+            color: #FFFFFF;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 1.5rem;
+            box-shadow: 0 8px 20px rgba(214, 36, 159, 0.35);
+            text-decoration: none;
+            transition: transform 0.25s ease;
+        }
+
+        .btn-float-ig:hover {
+            transform: scale(1.08);
+            color: #FFFFFF;
+        }
+
+        /* Ajustes Responsivos Mobile-First */
+        @media (max-width: 767.98px) {
+            .btn-cta-primary {
+                width: 100%;
+                font-size: 0.95rem;
+            }
+            .hero-visual-wrapper img {
+                height: 300px;
+            }
+            .whatsapp-tooltip {
+                display: none; /* Evita obstruir lectura en pantallas estrechas, visible en tablet/desktop */
+            }
+            .form-card {
+                padding: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- REGLA DE ORO: Barra Superior Minimalista (Sticky Header sin enlaces de fuga) -->
+    <header class="navbar-b2b sticky-top">
+        <div class="container d-flex justify-content-between align-items-center">
+            <a href="#" class="brand-logo">
+                <span class="brand-icon"><i class="bi bi-shield-plus"></i></span>
+                <div class="lh-1">
+                    <span class="d-block">DROVET <span style="color: var(--vet-teal);">OCCIDENTE</span></span>
+                    <small class="text-muted fw-semibold" style="font-size: 0.68rem;">DISTRIBUCIÓN MAYORISTA B2B</small>
+                </div>
+            </a>
+
+            <div class="d-flex align-items-center gap-2">
+                <button type="button" class="btn btn-b2b-outline d-none d-sm-inline-flex align-items-center gap-1" data-bs-toggle="modal" data-bs-target="#loginB2BModal">
+                    <i class="bi bi-person-lock"></i> Acceso Clientes B2B
+                </button>
+                <a href="#registro-mayorista" class="btn btn-b2b-solid d-inline-flex align-items-center gap-1">
+                    <span>Solicitar Lista Mayorista</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- SECCIÓN 1: HERO SECTION (Above the Fold - 60% Copy/CTA izquierda, 40% Visual derecha) -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-4 g-lg-5">
+                <!-- Columna Izquierda (60% -> col-lg-7) -->
+                <div class="col-lg-7">
+                    <div class="authority-pill mb-3">
+                        <i class="bi bi-patch-check-fill text-primary"></i>
+                        <span>DROGUERÍA VETERINARIA CERTIFICADA | COBERTURA ZULIA, LARA, TÁCHIRA, MÉRIDA, TRUJILLO Y BARINAS</span>
+                    </div>
+
+                    <h1 class="display-5 fw-extrabold mb-3" style="color: var(--vet-navy); line-height: 1.15;">
+                        Abastece tu clínica o agropecuaria con márgenes de hasta el <span style="color: var(--vet-teal);">35%</span> y stock garantizado en <span class="text-decoration-underline" style="text-decoration-color: var(--vet-amber) !important;">24 a 48 horas</span>.
+                    </h1>
+
+                    <p class="lead text-secondary mb-4" style="font-size: 1.12rem; line-height: 1.6;">
+                        Acceso directo a más de <strong>1,500 SKUs</strong> para grandes y pequeños animales. Sin esperar cotizaciones en PDF: consulta disponibilidad real, precios escalonados y recibe tus biológicos con <strong>Cadena de Frío Certificada (2°C – 8°C)</strong> en todo el occidente.
+                    </p>
+
+                    <div class="mb-2">
+                        <a href="#registro-mayorista" class="btn btn-cta-primary btn-lg">
+                            <span>Solicitar Acceso al Catálogo y Precios Mayoristas</span>
+                            <i class="bi bi-arrow-right-circle-fill fs-5"></i>
+                        </a>
+                    </div>
+
+                    <p class="text-muted small mb-0 d-flex align-items-center gap-2 mt-2">
+                        <i class="bi bi-shield-check text-success fs-6"></i>
+                        <span>Registro exclusivo para médicos veterinarios, clínicas y agrotiendas. <strong>Aprobación en menos de 2 horas.</strong></span>
+                    </p>
+                </div>
+
+                <!-- Columna Derecha (40% -> col-lg-5): Fotografía Realista de Transporte Refrigerado y Cava Térmica -->
+                <div class="col-lg-5">
+                    <div class="hero-visual-wrapper">
+                        <!-- Imagen fotográfica generada mediante Canvas/SVG de alta fidelidad y fotografía logística -->
+                        <img id="hero-coldchain-img" src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=900&q=85" 
+                             onerror="this.src='https://placehold.co/800x600/0B2545/FFFFFF?text=Transporte+Refrigerado+2C-8C+Veterinario'" 
+                             alt="Logística farmacéutica veterinaria y cadena de frío certificada">
+                        
+                        <!-- Indicador Telemetría Térmica en Vivo -->
+                        <div class="position-absolute bottom-0 start-0 end-0 p-3">
+                            <div class="cold-chain-badge d-flex align-items-center justify-content-between">
+                                <div>
+                                    <div class="small text-info fw-bold text-uppercase">Monitoreo Data-Logger Activo</div>
+                                    <div class="fw-bold">Biológicos y Vacunas Certificadas</div>
+                                </div>
+                                <div class="text-end">
+                                    <span class="badge bg-success fs-6 px-3 py-2">4.2 °C OK</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 2: BARRA DE AUTORIDAD Y RESPALDO DE MARCAS -->
+    <section class="brands-strip py-5">
+        <div class="container">
+            <p class="text-center text-uppercase fw-bold text-muted small mb-4" style="letter-spacing: 0.06em;">
+                Distribuidores autorizados de los laboratorios líderes en salud animal:
+            </p>
+
+            <!-- Logotipos en Escala de Grises con Hover -->
+            <div class="row row-cols-2 row-cols-sm-4 row-cols-lg-8 g-2 g-md-3 mb-5 justify-content-center">
+                <div class="col"><div class="lab-badge">ZOETIS</div></div>
+                <div class="col"><div class="lab-badge">BOEHRINGER</div></div>
+                <div class="col"><div class="lab-badge">MSD SALUD</div></div>
+                <div class="col"><div class="lab-badge">VIRBAC</div></div>
+                <div class="col"><div class="lab-badge">BROUWER</div></div>
+                <div class="col"><div class="lab-badge">ALDOR</div></div>
+                <div class="col"><div class="lab-badge">CALA</div></div>
+                <div class="col"><div class="lab-badge">LAB. NACIONALES</div></div>
+            </div>
+
+            <!-- Métricas de Impacto (3 Columnas) -->
+            <div class="row g-3 g-md-4">
+                <div class="col-md-4">
+                    <div class="metric-card d-flex align-items-center gap-3">
+                        <div class="feature-icon-box mb-0 flex-shrink-0" style="background: #DBEAFE; color: var(--vet-navy);">
+                            <i class="bi bi-hospital"></i>
+                        </div>
+                        <div>
+                            <h3 class="h4 fw-extrabold mb-0" style="color: var(--vet-navy);">+450</h3>
+                            <p class="text-muted small mb-0 fw-medium">Clínicas y agropecuarias abastecidas semanalmente.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card d-flex align-items-center gap-3">
+                        <div class="feature-icon-box mb-0 flex-shrink-0" style="background: #DCFCE7; color: #15803D;">
+                            <i class="bi bi-truck"></i>
+                        </div>
+                        <div>
+                            <h3 class="h4 fw-extrabold mb-0" style="color: #15803D;">99.4%</h3>
+                            <p class="text-muted small mb-0 fw-medium">De entregas puntuales en rutas occidentales.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="metric-card d-flex align-items-center gap-3">
+                        <div class="feature-icon-box mb-0 flex-shrink-0" style="background: #E0F2FE; color: var(--vet-teal);">
+                            <i class="bi bi-thermometer-snow"></i>
+                        </div>
+                        <div>
+                            <h3 class="h4 fw-extrabold mb-0" style="color: var(--vet-teal);">100%</h3>
+                            <p class="text-muted small mb-0 fw-medium">Trazabilidad térmica en vacunas y biológicos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 3: DIFERENCIADORES CLAVE (Cuadrícula 2x2) -->
+    <section class="py-5 my-md-3">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 780px;">
+                <span class="text-uppercase fw-bold small" style="color: var(--vet-teal);">Ventaja Competitiva B2B</span>
+                <h2 class="h1 fw-extrabold mt-1" style="color: var(--vet-navy);">
+                    Por qué las clínicas y agropecuarias líderes del occidente están migrando su abastecimiento con nosotros
+                </h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Tarjeta 1 -->
+                <div class="col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon-box">
+                            <i class="bi bi-snow2"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3" style="color: var(--vet-navy);">
+                            1. Cadena de Frío Blindada para Climas Extremos (2°C – 8°C)
+                        </h3>
+                        <p class="text-secondary mb-0" style="line-height: 1.65;">
+                            Sabemos lo que significa transportar biológicos por el Zulia, el Sur del Lago o los llanos. Garantizamos transporte refrigerado monitoreado con data-loggers desde nuestro almacén hasta tu mostrador. <strong>Si se rompe la cadena, asumimos el 100% del lote.</strong>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 2 -->
+                <div class="col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon-box" style="background: #E0F2FE; color: #0284C7;">
+                            <i class="bi bi-laptop"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3" style="color: var(--vet-navy);">
+                            2. Portal B2B con Stock y Precios en Tiempo Real (Adiós a los PDFs viejos)
+                        </h3>
+                        <p class="text-secondary mb-0" style="line-height: 1.65;">
+                            Olvídate de preguntar producto por producto y esperar horas por un vendedor. Entra con tu usuario, filtra por principio activo (ej. <em>Ivermectina 3.15%</em>), verifica fechas de vencimiento del lote actual y arma tu pedido tipo hoja de cálculo en minutos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 3 -->
+                <div class="col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon-box" style="background: #DCFCE7; color: #16A34A;">
+                            <i class="bi bi-heart-pulse"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3" style="color: var(--vet-navy);">
+                            3. Portafolio Dual: Ganadería y Pequeños Animales
+                        </h3>
+                        <p class="text-secondary mb-0" style="line-height: 1.65;">
+                            Un solo proveedor para toda tu operación. Desde biológicos antiaftosa, clostridiosis y biotecnología reproductiva para fincas, hasta vacunas quíntuples, dermatológicos, anestésicos y alimentos medicados para clínicas urbanas.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Tarjeta 4 -->
+                <div class="col-md-6">
+                    <div class="feature-card">
+                        <div class="feature-icon-box" style="background: #FEF3C7; color: #D97706;">
+                            <i class="bi bi-currency-exchange"></i>
+                        </div>
+                        <h3 class="h4 fw-bold mb-3" style="color: var(--vet-navy);">
+                            4. Facilidades Financieras y Pagos Multimoneda
+                        </h3>
+                        <p class="text-secondary mb-0" style="line-height: 1.65;">
+                            Adaptados a la realidad operativa de Venezuela. Aceptamos Zelle, transferencias nacionales, efectivo en divisas y conversión automática transparente a tasa BCV. Además, accede a <strong>líneas de crédito directo a partir de tu tercer pedido recurrente</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 4: OFERTA GANCHO DE PRIMER PEDIDO -->
+    <section class="py-4">
+        <div class="container">
+            <div class="promo-banner p-4 p-md-5 shadow-lg">
+                <div class="row align-items-center g-4">
+                    <div class="col-lg-8">
+                        <span class="badge bg-warning text-dark fw-bold px-3 py-2 mb-3 text-uppercase">
+                            <i class="bi bi-lightning-charge-fill"></i> Incentivo de Apertura Inmediata
+                        </span>
+                        <h2 class="h1 fw-extrabold mb-3">
+                            Beneficio Exclusivo de Apertura de Cuenta B2B
+                        </h2>
+                        <p class="lead mb-0 opacity-95" style="line-height: 1.6;">
+                            Registra tu clínica o agropecuaria hoy y obtén un <strong class="text-warning">10% de descuento adicional</strong> en tu primera orden mayorista (aplica en fármacos e instrumental seleccionados) + <strong class="text-warning">Envío Gratis</strong> en tu primer despacho dentro de nuestras rutas principales (Maracaibo, Barquisimeto, San Cristóbal, El Vigía, Mérida, Valera y Barinas).
+                        </p>
+                    </div>
+                    <div class="col-lg-4 text-lg-end">
+                        <a href="#registro-mayorista" class="btn btn-cta-primary btn-lg w-100">
+                            <span>Reclamar mi 10% de Descuento y Crear Cuenta</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 5: RUTAS LOGÍSTICAS Y TIEMPOS DE ENTREGA -->
+    <section class="py-5 my-md-3">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+                <span class="text-uppercase fw-bold small" style="color: var(--vet-teal);">Transparencia Operativa</span>
+                <h2 class="h1 fw-extrabold mt-1" style="color: var(--vet-navy);">
+                    Cobertura Logística Semanal en Todo el Occidente
+                </h2>
+            </div>
+
+            <div class="row align-items-center g-4 g-lg-5">
+                <!-- Izquierda: Mapa Esquemático Interactivo del Occidente de Venezuela -->
+                <div class="col-lg-5">
+                    <div class="p-4 rounded-4 border bg-light text-center">
+                        <h5 class="fw-bold mb-3" style="color: var(--vet-navy);">Red de Distribución Refrigerada</h5>
+                        <!-- Mapa SVG Esquemático de los 6 Estados Occidentales -->
+                        <svg viewBox="0 0 420 340" class="w-100 h-auto rounded-3 bg-white p-2 border" role="img" aria-label="Mapa esquemático de rutas en el Occidente de Venezuela">
+                            <defs>
+                                <linearGradient id="routeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" stop-color="#0B2545"/>
+                                    <stop offset="100%" stop-color="#0077B6"/>
+                                </linearGradient>
+                            </defs>
+                            <!-- Siluetas esquemáticas de regiones -->
+                            <!-- Zulia -->
+                            <path d="M55,40 L135,35 L155,115 L125,180 L45,165 L35,95 Z" fill="#E0F2FE" stroke="#0077B6" stroke-width="2"/>
+                            <text x="72" y="105" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800" fill="#0B2545">ZULIA</text>
+                            
+                            <!-- Lara -->
+                            <path d="M155,55 L265,50 L280,115 L195,125 Z" fill="#DBEAFE" stroke="#0077B6" stroke-width="2"/>
+                            <text x="205" y="92" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800" fill="#0B2545">LARA</text>
+
+                            <!-- Trujillo -->
+                            <path d="M140,125 L205,125 L200,175 L145,175 Z" fill="#F0F9FF" stroke="#0077B6" stroke-width="2"/>
+                            <text x="150" y="155" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800" fill="#0B2545">TRUJILLO</text>
+
+                            <!-- Mérida -->
+                            <path d="M105,175 L180,175 L165,225 L95,215 Z" fill="#E0F2FE" stroke="#0077B6" stroke-width="2"/>
+                            <text x="118" y="203" font-family="Plus Jakarta Sans, sans-serif" font-size="12" font-weight="800" fill="#0B2545">MÉRIDA</text>
+
+                            <!-- Táchira -->
+                            <path d="M55,205 L105,215 L100,275 L45,265 Z" fill="#DBEAFE" stroke="#0077B6" stroke-width="2"/>
+                            <text x="53" y="245" font-family="Plus Jakarta Sans, sans-serif" font-size="11" font-weight="800" fill="#0B2545">TÁCHIRA</text>
+
+                            <!-- Barinas -->
+                            <path d="M165,180 L315,175 L335,265 L145,270 Z" fill="#DCFCE7" stroke="#15803D" stroke-width="2"/>
+                            <text x="225" y="228" font-family="Plus Jakarta Sans, sans-serif" font-size="13" font-weight="800" fill="#166534">BARINAS</text>
+
+                            <!-- Líneas de Conexión Logística -->
+                            <polyline points="85,75 170,150 135,195 75,235" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="5,4"/>
+                            <polyline points="225,85 170,150 245,215" fill="none" stroke="#F59E0B" stroke-width="3" stroke-dasharray="5,4"/>
+
+                            <!-- Nodos Ciudades Principales -->
+                            <circle cx="85" cy="75" r="5" fill="#0B2545"/>
+                            <circle cx="225" cy="85" r="5" fill="#0B2545"/>
+                            <circle cx="170" cy="150" r="5" fill="#0B2545"/>
+                            <circle cx="135" cy="195" r="5" fill="#0B2545"/>
+                            <circle cx="75" cy="235" r="5" fill="#0B2545"/>
+                            <circle cx="245" cy="215" r="5" fill="#15803D"/>
+                        </svg>
+                        <div class="d-flex justify-content-center gap-3 mt-3 small text-muted fw-semibold">
+                            <span><i class="bi bi-circle-fill text-warning"></i> Rutas Activas</span>
+                            <span><i class="bi bi-snow text-primary"></i> Flota Refrigerada</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Derecha: Detalle de Rutas y Frecuencias -->
+                <div class="col-lg-7">
+                    <div class="route-row">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                            <h4 class="h6 fw-extrabold mb-0" style="color: var(--vet-navy);">
+                                <i class="bi bi-geo-alt-fill text-primary"></i> Eje Zulia y Sur del Lago
+                            </h4>
+                            <span class="badge-time">Entregas en 24h - Lunes a Viernes</span>
+                        </div>
+                        <p class="text-secondary small mb-0">Maracaibo, Cabimas, Machiques, Santa Bárbara, El Vigía.</p>
+                    </div>
+
+                    <div class="route-row">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                            <h4 class="h6 fw-extrabold mb-0" style="color: var(--vet-navy);">
+                                <i class="bi bi-geo-alt-fill text-primary"></i> Eje Centro-Occidental
+                            </h4>
+                            <span class="badge-time">Entregas en 24h - Diario</span>
+                        </div>
+                        <p class="text-secondary small mb-0">Barquisimeto, Carora, Acarigua, Guanare.</p>
+                    </div>
+
+                    <div class="route-row">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                            <h4 class="h6 fw-extrabold mb-0" style="color: var(--vet-navy);">
+                                <i class="bi bi-geo-alt-fill text-primary"></i> Eje Andino
+                            </h4>
+                            <span class="badge-time" style="background: #E0F2FE; color: #0369A1;">Entregas en 24h a 48h - Martes y Viernes</span>
+                        </div>
+                        <p class="text-secondary small mb-0">San Cristóbal, La Grita, Mérida, Valera, Trujillo.</p>
+                    </div>
+
+                    <div class="route-row mb-0">
+                        <div class="d-flex flex-wrap justify-content-between align-items-center gap-2 mb-1">
+                            <h4 class="h6 fw-extrabold mb-0" style="color: var(--vet-navy);">
+                                <i class="bi bi-geo-alt-fill text-primary"></i> Eje Llanos Occidentales
+                            </h4>
+                            <span class="badge-time" style="background: #E0F2FE; color: #0369A1;">Entregas en 48h - Miércoles y Sábados</span>
+                        </div>
+                        <p class="text-secondary small mb-0">Barinas, Socopó, Pedraza.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 6: PRUEBA SOCIAL VERIFICADA (Testimonios de Colegas) -->
+    <section class="py-5 bg-white border-top">
+        <div class="container">
+            <div class="text-center mx-auto mb-5" style="max-width: 720px;">
+                <span class="text-uppercase fw-bold small" style="color: var(--vet-teal);">Colegas Verificados</span>
+                <h2 class="h1 fw-extrabold mt-1" style="color: var(--vet-navy);">
+                    Respaldado por médicos veterinarios y propietarios en todo el occidente
+                </h2>
+            </div>
+
+            <div class="row g-4">
+                <!-- Testimonio 1: Clínica Urbana / Mascotas -->
+                <div class="col-md-6">
+                    <div class="testimonial-card d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="text-warning mb-3 fs-5">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="fst-italic text-dark mb-4" style="font-size: 1.05rem; line-height: 1.65;">
+                                "En San Cristóbal sufrimos mucho con el quiebre de stock de vacunas para perros y gatos en temporada alta. Desde que abrimos cuenta con ellos, vemos el inventario en vivo desde el teléfono y los biológicos llegan fríos y con su inserto técnico. Nos subió el margen un 12%."
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top">
+                            <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&fit=crop&w=300&q=85" 
+                                 onerror="this.src='https://placehold.co/150x150/0B2545/FFFFFF?text=Dra.+MV'" 
+                                 alt="Dra. Mariana Villalobos" class="doctor-avatar">
+                            <div>
+                                <h5 class="h6 fw-bold mb-0" style="color: var(--vet-navy);">Dra. Mariana Villalobos</h5>
+                                <div class="small text-muted">Directora Médica, Clínica Veterinaria Los Andes</div>
+                                <span class="badge bg-light text-dark border mt-1">San Cristóbal, Táchira • CMV Verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Testimonio 2: Agropecuaria / Ganadería -->
+                <div class="col-md-6">
+                    <div class="testimonial-card d-flex flex-column justify-content-between">
+                        <div>
+                            <div class="text-warning mb-3 fs-5">
+                                <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i>
+                            </div>
+                            <p class="fst-italic text-dark mb-4" style="font-size: 1.05rem; line-height: 1.65;">
+                                "Lo que más valoro es poder buscar por molécula cuando un laboratorio falla y hacer el pedido rápido sin perder toda la mañana en WhatsApp. La ruta hacia Machiques es puntual y el crédito directo nos ha permitido crecer."
+                            </p>
+                        </div>
+                        <div class="d-flex align-items-center gap-3 pt-3 border-top">
+                            <img src="https://images.unsplash.com/photo-1612349317150-e413f6a5b16d?auto=format&fit=crop&w=300&q=85" 
+                                 onerror="this.src='https://placehold.co/150x150/0077B6/FFFFFF?text=Dr.+RU'" 
+                                 alt="Dr. Roberto Urdaneta" class="doctor-avatar">
+                            <div>
+                                <h5 class="h6 fw-bold mb-0" style="color: var(--vet-navy);">Dr. Roberto Urdaneta</h5>
+                                <div class="small text-muted">Médico Veterinario y Propietario, Agropecuaria El Ganadero</div>
+                                <span class="badge bg-light text-dark border mt-1">Perijá, Zulia • CMV Verificado</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 7: FORMULARIO DE CAPTACIÓN DE BAJA FRICCIÓN (Gatekeeping Inteligente) -->
+    <section id="registro-mayorista" class="py-5" style="background: linear-gradient(180deg, #F8FAFC 0%, #E0F2FE 100%);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-7 col-xl-6">
+                    <div class="form-card">
+                        <!-- Vista del Formulario -->
+                        <div id="form-container">
+                            <div class="text-center mb-4">
+                                <span class="badge bg-primary-subtle text-primary fw-bold px-3 py-2 mb-2">
+                                    <i class="bi bi-unlock-fill"></i> ACCESO EXCLUSIVO B2B
+                                </span>
+                                <h2 class="h2 fw-extrabold" style="color: var(--vet-navy);">
+                                    Solicita tu Acceso Mayorista y Lista de Precios
+                                </h2>
+                                <p class="text-muted small mb-0">
+                                    Completa estos datos básicos para validar tu perfil comercial. <em>(Te solicitaremos tu RIF y registro sanitario/colegiatura únicamente al momento de activar tu crédito o facturar fármacos regulados).</em>
+                                </p>
+                            </div>
+
+                            <form id="b2bLeadForm" novalidate>
+                                <div class="mb-3">
+                                    <label for="nombreRegente" class="form-label fw-semibold">1. Nombre y Apellido / Médico Regente *</label>
+                                    <input type="text" class="form-control" id="nombreRegente" placeholder="Ej. Dr. Carlos Pérez" required>
+                                    <div class="invalid-feedback">Por favor ingresa el nombre del médico o encargado.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="nombreEmpresa" class="form-label fw-semibold">2. Nombre de la Clínica, Agropecuaria o Farmacia *</label>
+                                    <input type="text" class="form-control" id="nombreEmpresa" placeholder="Ej. Agropecuaria San José C.A." required>
+                                    <div class="invalid-feedback">Ingresa el nombre comercial de tu establecimiento.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="estadoCiudad" class="form-label fw-semibold">3. Estado / Ciudad *</label>
+                                    <select class="form-select" id="estadoCiudad" required>
+                                        <option value="" selected disabled>Selecciona tu ubicación...</option>
+                                        <option value="Zulia">Zulia (Maracaibo / Machiques / Sur del Lago)</option>
+                                        <option value="Lara">Lara (Barquisimeto / Carora)</option>
+                                        <option value="Táchira">Táchira (San Cristóbal / La Grita)</option>
+                                        <option value="Mérida">Mérida (Mérida / El Vigía)</option>
+                                        <option value="Trujillo">Trujillo (Valera / Trujillo)</option>
+                                        <option value="Barinas">Barinas (Barinas / Socopó / Pedraza)</option>
+                                        <option value="Otro">Otro estado del país</option>
+                                    </select>
+                                    <div class="invalid-feedback">Selecciona tu estado para asignar tu ruta logística.</div>
+                                </div>
+
+                                <div class="mb-3">
+                                    <label for="whatsappDirecto" class="form-label fw-semibold">4. WhatsApp Directo (Con código de área) *</label>
+                                    <input type="tel" class="form-control" id="whatsappDirecto" placeholder="Ej. 0414-1234567" required>
+                                    <div class="invalid-feedback">Ingresa un número de WhatsApp válido para enviarte tus credenciales.</div>
+                                </div>
+
+                                <div class="mb-4">
+                                    <label class="form-label fw-semibold d-block">5. Enfoque principal (Selección rápida) *</label>
+                                    <div class="row g-2">
+                                        <div class="col-12 col-sm-4">
+                                            <label class="focus-option-card w-100">
+                                                <input class="form-check-input mt-0" type="radio" name="enfoque" value="Pequeños Animales" required>
+                                                <span class="small">Pequeños Animales</span>
+                                            </label>
+                                        </div>
+                                        <div class="col-12 col-sm-4">
+                                            <label class="focus-option-card w-100">
+                                                <input class="form-check-input mt-0" type="radio" name="enfoque" value="Ganadería / Grandes Animales">
+                                                <span class="small">Ganadería / Grandes</span>
+                                            </label>
+                                        </div>
+                                        <div class="col-12 col-sm-4">
+                                            <label class="focus-option-card w-100">
+                                                <input class="form-check-input mt-0" type="radio" name="enfoque" value="Ambos" checked>
+                                                <span class="small">Ambos</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <button type="submit" class="btn btn-cta-primary w-100 btn-lg">
+                                    <span>Desbloquear Precios Mayoristas Ahora</span>
+                                    <i class="bi bi-key-fill"></i>
+                                </button>
+                            </form>
+                        </div>
+
+                        <!-- AUTOMATIZACIÓN POST-REGISTRO: Thank You State Inmediato con Botón Directo a WhatsApp -->
+                        <div id="thank-you-container" class="text-center py-3 d-none">
+                            <div class="mb-3">
+                                <span class="d-inline-flex align-items-center justify-content-center rounded-circle bg-success-subtle text-success" style="width: 72px; height: 72px; font-size: 2.5rem;">
+                                    <i class="bi bi-check-circle-fill"></i>
+                                </span>
+                            </div>
+                            <h3 class="h3 fw-extrabold mb-2" style="color: var(--vet-navy);">
+                                ¡Solicitud Recibida con Éxito!
+                            </h3>
+                            <p class="text-secondary mb-4" id="thank-you-summary">
+                                Hemos reservado tu cupo para el <strong>10% de descuento + Envío Gratis</strong> en tu primer pedido.
+                            </p>
+                            <div class="p-3 rounded-3 bg-light border mb-4 text-start small">
+                                <strong>Siguiente paso (Aprobación en &lt; 15 min):</strong> Haz clic en el botón inferior para validar tu número de colegiatura/RIF vía WhatsApp con un asesor B2B y recibir tu usuario y clave del portal en vivo.
+                            </div>
+                            <a id="direct-wa-confirm-btn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-success btn-lg w-100 fw-bold py-3 rounded-3 shadow">
+                                <i class="bi bi-whatsapp me-2"></i> Activar mi Cuenta B2B por WhatsApp Ahora
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 8: PREGUNTAS FRECUENTES (FAQ - Manejo de Objeciones) -->
+    <section class="py-5 bg-white">
+        <div class="container" style="max-width: 850px;">
+            <div class="text-center mb-5">
+                <span class="text-uppercase fw-bold small" style="color: var(--vet-teal);">Resolvemos tus dudas</span>
+                <h2 class="h1 fw-extrabold mt-1" style="color: var(--vet-navy);">Preguntas Frecuentes B2B</h2>
+            </div>
+
+            <div class="accordion" id="faqB2B">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq1">
+                            1. ¿Por qué no muestran los precios de forma pública en esta página?
+                        </button>
+                    </h2>
+                    <div id="faq1" class="accordion-collapse collapse show" data-bs-parent="#faqB2B">
+                        <div class="accordion-body text-secondary">
+                            Protegemos la rentabilidad de nuestros clientes. Al restringir los precios mayoristas únicamente a clínicas, agropecuarias y médicos veterinarios verificados, evitamos que el cliente final (propietarios de mascotas o fincas) conozca tus costos de compra.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2">
+                            2. ¿Cuál es el pedido mínimo para compras al mayor?
+                        </button>
+                    </h2>
+                    <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqB2B">
+                        <div class="accordion-body text-secondary">
+                            Nuestro pedido mínimo de apertura es de <strong>$150 USD</strong> (o su equivalente en Bolívares a tasa BCV), pudiendo combinar cajas cerradas y unidades fraccionadas en fármacos de alta rotación.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3">
+                            3. ¿Cómo garantizan la autenticidad y el vencimiento de los productos?
+                        </button>
+                    </h2>
+                    <div id="faq3" class="accordion-collapse collapse" data-bs-parent="#faqB2B">
+                        <div class="accordion-body text-secondary">
+                            Operamos bajo estricto cumplimiento de las Buenas Prácticas de Almacenamiento y Distribución (BPAD) y permisología INSAI vigente. En nuestro portal puedes ver la fecha exacta de vencimiento de cada lote antes de añadirlo al carrito.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4">
+                            4. ¿Qué documentos necesito para comprar antibióticos, anestésicos o biológicos?
+                        </button>
+                    </h2>
+                    <div id="faq4" class="accordion-collapse collapse" data-bs-parent="#faqB2B">
+                        <div class="accordion-body text-secondary">
+                            Una vez que envíes el formulario de registro, un ejecutivo validará tu RIF jurídico/personal, el permiso sanitario del establecimiento y el número de colegiatura del médico veterinario regente para habilitar la compra de productos regulados.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN 9: FOOTER DE CUMPLIMIENTO LEGAL -->
+    <footer class="py-5 text-white" style="background-color: var(--vet-navy);">
+        <div class="container">
+            <div class="row g-4 align-items-center pb-4 border-bottom border-secondary">
+                <div class="col-lg-6">
+                    <div class="d-flex align-items-center gap-2 mb-2">
+                        <i class="bi bi-shield-plus fs-3 text-info"></i>
+                        <span class="fw-extrabold fs-5 font-heading">DROGUERÍA VETERINARIA OCCIDENTE C.A.</span>
+                    </div>
+                    <p class="small text-light opacity-75 mb-1">
+                        RIF: J-40892341-0 • Registro Sanitario Droguería Veterinaria / INSAI N° DV-OCC-0412-2026
+                    </p>
+                    <p class="small text-light opacity-75 mb-0">
+                        <i class="bi bi-geo-alt text-info"></i> Centro de Distribución Refrigerado: Zona Industrial Paramillo / Eje Panamericano, Occidente de Venezuela.
+                    </p>
+                </div>
+                <div class="col-lg-6 text-lg-end">
+                    <div class="p-3 rounded-3 d-inline-block text-start" style="background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.15);">
+                        <div class="small fw-bold text-warning mb-1">
+                            <i class="bi bi-exclamation-triangle-fill"></i> AVISO REGULATORIO INSAI / MPPS
+                        </div>
+                        <p class="small mb-0 opacity-90">
+                            "Venta exclusiva bajo prescripción y supervisión de Médico Veterinario colegiado. Uso exclusivo para clínicas veterinarias, agropecuarias y farmacias autorizadas."
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="pt-3 d-flex flex-wrap justify-content-between align-items-center small opacity-75">
+                <span>&copy; 2026 Droguería Veterinaria Occidente. Todos los derechos reservados.</span>
+                <span>Cadena de Frío Certificada 2°C – 8°C</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL DE ACCESO CLIENTES B2B (Para compras recurrentes sin salir de la página) -->
+    <div class="modal fade" id="loginB2BModal" tabindex="-1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content rounded-4 border-0 shadow-lg">
+                <div class="modal-header border-bottom-0 pb-0">
+                    <h5 class="modal-title fw-extrabold" style="color: var(--vet-navy);">Portal B2B Clientes Activos</h5>
+                    <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+                </div>
+                <div class="modal-body p-4">
+                    <p class="text-muted small mb-3">Ingresa tus credenciales asignadas para consultar inventario en vivo y precios escalonados.</p>
+                    <form id="b2bLoginForm">
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">RIF o Usuario B2B</label>
+                            <input type="text" class="form-control" placeholder="Ej. J-12345678-9" required>
+                        </div>
+                        <div class="mb-3">
+                            <label class="form-label small fw-bold">Contraseña</label>
+                            <input type="password" class="form-control" placeholder="••••••••" required>
+                        </div>
+                        <div id="loginFeedback" class="alert alert-warning small d-none">
+                            Tu cuenta aún está en proceso de validación o las credenciales no coinciden. Si aún no tienes cuenta, regístrate abajo.
+                        </div>
+                        <button type="submit" class="btn btn-b2b-solid w-100 py-2 fw-bold">Ingresar al Catálogo en Vivo</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- GLOBOS FLOTANTES DE CHAT WHATSAPP (+584147376357) E INSTAGRAM (@pedroalfonsogarciaduran) -->
+    <div class="floating-socials">
+        <!-- Globo Instagram -->
+        <a href="https://www.instagram.com/pedroalfonsogarciaduran" 
+           target="_blank" 
+           rel="noopener noreferrer" 
+           class="btn-float-ig" 
+           title="Síguenos en Instagram @pedroalfonsogarciaduran"
+           aria-label="Instagram @pedroalfonsogarciaduran">
+            <i class="bi bi-instagram"></i>
+        </a>
+
+        <!-- Globo WhatsApp Business con Texto Especificado y Mensaje Predefinido -->
+        <div class="whatsapp-wrapper">
+            <div class="whatsapp-tooltip">
+                ¿Prefieres enviar tu lista de pedido por foto?
+            </div>
+            <a href="https://wa.me/584147376357?text=Hola%2C%20soy%20m%C3%A9dico%20veterinario%20%2F%20encargado%20de%20compras.%20Quisiera%20solicitar%20acceso%20al%20cat%C3%A1logo%20mayorista%2C%20condiciones%20de%20env%C3%ADo%20y%20el%2010%25%20de%20descuento%20de%20primer%20pedido." 
+               target="_blank" 
+               rel="noopener noreferrer" 
+               class="btn-float-wa" 
+               title="Contactar por WhatsApp Business"
+               aria-label="Chat de WhatsApp Business">
+                <i class="bi bi-whatsapp"></i>
+            </a>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5.3 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- Lógica de Conversión, Validación y Automatización Post-Registro -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+            const leadForm = document.getElementById('b2bLeadForm');
+            const formContainer = document.getElementById('form-container');
+            const thankYouContainer = document.getElementById('thank-you-container');
+            const thankYouSummary = document.getElementById('thank-you-summary');
+            const directWaBtn = document.getElementById('direct-wa-confirm-btn');
+
+            // Manejo del envío del formulario B2B (Gatekeeping inteligente + Thank You Page instantánea)
+            leadForm.addEventListener('submit', function (event) {
+                event.preventDefault();
+                event.stopPropagation();
+
+                if (!leadForm.checkValidity()) {
+                    leadForm.classList.add('was-validated');
+                    return;
+                }
+
+                // Capturar datos ingresados
+                const nombre = document.getElementById('nombreRegente').value.trim();
+                const empresa = document.getElementById('nombreEmpresa').value.trim();
+                const estado = document.getElementById('estadoCiudad').value;
+                const whatsappCliente = document.getElementById('whatsappDirecto').value.trim();
+                const enfoque = document.querySelector('input[name="enfoque"]:checked').value;
+
+                // Construir mensaje personalizado hacia WhatsApp (+584147376357) para acelerar verificación
+                const mensajeWA = `Hola, acabo de registrarme en la web para acceso mayorista B2B.\n` +
+                                  `• Médico/Encargado: ${nombre}\n` +
+                                  `• Establecimiento: ${empresa}\n` +
+                                  `• Ubicación: ${estado}\n` +
+                                  `• Enfoque: ${enfoque}\n` +
+                                  `Quisiera validar mi RIF/Colegiatura para activar mi cuenta y reclamar el 10% de descuento + Envío Gratis.`;
+
+                const waUrl = `https://wa.me/584147376357?text=${encodeURIComponent(mensajeWA)}`;
+
+                // Actualizar vista de agradecimiento
+                thankYouSummary.innerHTML = `Hola <strong>${nombre}</strong>, hemos reservado para <strong>${empresa}</strong> (${estado}) el <strong>10% de descuento adicional + Envío Gratis</strong> en su primera orden mayorista.`;
+                directWaBtn.href = waUrl;
+
+                // Transición suave a la Thank You View
+                formContainer.classList.add('d-none');
+                thankYouContainer.classList.remove('d-none');
+            });
+
+            // Simulación de validación en Modal Clientes Recurrentes
+            const loginForm = document.getElementById('b2bLoginForm');
+            const loginFeedback = document.getElementById('loginFeedback');
+            if (loginForm) {
+                loginForm.addEventListener('submit', function (e) {
+                    e.preventDefault();
+                    loginFeedback.classList.remove('d-none');
+                });
+            }
+        });
+    </script>
+</body>
+</html>
